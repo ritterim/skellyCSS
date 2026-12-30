@@ -15,7 +15,7 @@ on:
 jobs:
 
   version-tag-build:
-    uses: ritterim/public-github-actions/.github/workflows/npm-packages-release-on-tag-jfrog.yml@v1.16.5
+    uses: ritterim/public-github-actions/.github/workflows/npm-packages-release-on-tag-jfrog.yml@25112a336997bb966203c63bbf56c1ae998e5dd9 # v1.17.42
     #uses: ./.github/workflows/npm-packages-release-on-tag-jfrog.yml
     secrets:
       npmjs_org_api_key: ${{ secrets.RITTERIM_NPMJS_PUBLISH_TOKEN }}

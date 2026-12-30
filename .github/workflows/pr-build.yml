@@ -16,7 +16,7 @@ on:
 jobs:
 
   pr-build:
-    uses: ritterim/public-github-actions/.github/workflows/npm-packages-pr-build.yml@v1.16.5
+    uses: ritterim/public-github-actions/.github/workflows/npm-packages-pr-build.yml@25112a336997bb966203c63bbf56c1ae998e5dd9 # v1.17.42
     #uses: ./.github/workflows/npm-packages-pr-build.yml
     with:
       always_increment_patch_version: true
