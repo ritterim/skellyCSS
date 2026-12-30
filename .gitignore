@@ -107,3 +107,13 @@ typings/
 
 #Other Files
 .DS_store
+
+# VS Code personal settings
+.vscode/
+
+# Secrets and local config
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
